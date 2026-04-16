@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Novo Endereço</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/alasql@1.7/dist/alasql.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+    <script src="js/db.js"></script>
+    <script src="js/enderecos.js"></script>
+
+</head>
+
+<body>
+
+    <div class="container mt-4">
+
+        <h3 class="mb-4 fw-bold text-dark d-flex align-items-center">
+            <i class="bi bi-geo-alt-fill me-2 fs-4"></i>
+            Novo Endereço
+        </h3>
+
+        <form>
+
+            <div class="row">
+
+                <div class="col-md-4 mb-3">
+                    <label class="form-label fw-bold">CEP</label>
+                    <input id="cep" class="form-control" placeholder="Digite o CEP">
+                </div>
+
+                <div class="col-md-8 mb-3">
+                    <label class="form-label fw-bold">Rua</label>
+                    <input id="rua" class="form-control" placeholder="Digite a rua">
+                </div>
+
+                <div class="col-md-6 mb-3">
+                    <label class="form-label fw-bold">Bairro</label>
+                    <input id="bairro" class="form-control" placeholder="Digite o bairro">
+                </div>
+
+                <div class="col-md-6 mb-3">
+                    <label class="form-label fw-bold">Cidade</label>
+                    <input id="cidade" class="form-control" placeholder="Digite a cidade">
+                </div>
+
+                <div class="col-md-6 mb-3">
+                    <label class="form-label fw-bold">Estado</label>
+                    <input id="estado" class="form-control" placeholder="Digite o estado">
+                </div>
+
+                <div class="col-md-6 mb-3">
+                    <label class="form-label fw-bold">País</label>
+                    <input id="pais" class="form-control" placeholder="Digite o país">
+                </div>
+
+            </div>
+
+        </form>
+
+        <div class="botoes-direita">
+
+            <button class="btn btn-success" onclick="salvarEndereco()">
+                Salvar
+            </button>
+
+            <button class="btn btn-secondary me-2" onclick="voltarClientes()">
+                Voltar
+            </button>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Informação Clientes</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/alasql@1.7/dist/alasql.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <script src="js/db.js"></script>
+    <script src="js/detalheCliente.js"></script>
+</head>
+
+<body>
+    <div class="container-fluid px-3">
+        <h3>
+            <i class="bi bi-person-fill me-2"></i> Informação Clientes
+        </h3>
+
+        <div id="dadosCliente" style="margin-bottom:15px;"></div>
+        <br>
+
+        <div class="table-responsive">
+            <table class="table table-bordered">
+                <thead>
+                    <tr>
+                        <th>CEP</th>
+                        <th>Rua</th>
+                        <th>Bairro</th>
+                        <th>Cidade</th>
+                        <th>Estado</th>
+                        <th>País</th>
+                        <th>Principal</th>
+                    </tr>
+                </thead>
+                <tbody id="listaEnderecos"></tbody>
+            </table>
+        </div>
+        <br>
+
+        <div class="botoes-direita">
+
+            <button class="btn btn-success rounded-pill" onclick="novoEndereco()">
+                + Adicionar Endereço
+            </button>
+
+            <button class="btn btn-secondary rounded-pill me-2" onclick="voltarLista()">
+                Voltar
+            </button>
+
+        </div>
+    </div>
+</body>
+
+</html>

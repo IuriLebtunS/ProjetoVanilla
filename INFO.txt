@@ -1,0 +1,66 @@
+PROJETO: Sistema Web (JavaScript + AlaSQL)
+
+TECNOLOGIAS USADAS
+-------------------------
+
+HTML5
+CSS3
+JavaScript (Vanilla)
+Bootstrap
+AlaSQL (banco de dados em memória no navegador).
+
+DESCRICAO
+--------------------------
+
+Este projeto é uma aplicação web simples para cadastro de 
+clientes e seus endereços. A ideia foi simular um sistema 
+básico de gerenciamento, onde é possível cadastrar clientes,
+adicionar endereços e visualizar essas informações de forma organizada.
+
+COMO EXECUTAR
+---------------------------
+
+Opção 1:
+Abrir o arquivo index.html direto no navegador
+
+OPÇÃO 2 (Recomendado):
+
+Abrir o projeto no Visual Studio Code
+Instalar a extensão "Live Server"
+Clicar com botão direito no "index.html"
+Selecionar "Open with Live Server"
+
+
+BANCO DE DADOS
+-------------------------------
+
+O projeto utiliza a biblioteca AlaSQL
+O banco de dados é executado diretamente no navegador (client-side)
+Os dados são armazenados em memória ou no LocalStorage.
+
+IMPORTANTE:
+------------------------------
+
+FUNCIONALIDADES PRINCIPAIS
+Cadastro de usuários
+Listagem de dados
+Manipulação de informações utilizando AlaSQL
+
+
+OBSERVAÇÕES
+Não é necessário configurar banco de dados externo (como SQL Server ou PostgreSQL)
+Todo o funcionamento ocorre no navegador.
+
+USUÁRIOS PARA TESTE
+---------------------------------
+Para facilitar os testes, já existem usuários pré-cadastrados:
+
+Usuário: admin1 | Senha: 123
+Usuário: admin2 | Senha: 123
+
+----------------------------------
+
+index.html → página principal
+/css → estilos
+/js → scripts JavaScript
+/libs o bibliotecas externas (Bootstrap / AlaSQL)

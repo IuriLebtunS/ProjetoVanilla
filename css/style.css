@@ -1,0 +1,375 @@
+/* ============================= */
+/* ESTILO GLOBAL - TODAS AS VIEWS */
+/* Clientes / Endereços / Index */
+/* ============================= */
+
+body {
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    margin: 0;
+
+    padding: 20px;
+
+    background-color: #ffffff;
+
+}
+
+/* ============================= */
+/* TÍTULOS */
+/* ============================= */
+
+h1,
+h2 {
+
+    text-align: center;
+
+}
+
+h3 {
+
+    margin-top: 20px;
+
+}
+
+/* ============================= */
+/* INPUTS */
+/* ============================= */
+
+input {
+
+    width: 100%;
+
+    padding: 10px;
+
+    margin-bottom: 10px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 5px;
+
+    box-sizing: border-box;
+
+}
+
+/* ============================= */
+/* BOTÕES */
+/* ============================= */
+
+button {
+
+    padding: 10px 20px;
+
+    background-color: #007BFF;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 5px;
+
+    cursor: pointer;
+
+    font-size: 14px;
+
+    margin-bottom: 10px;
+
+}
+
+.botoes-direita {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px; /* espaço entre botões */
+    margin-top: 20px;
+}
+
+button:hover {
+    filter: brightness(95%);
+}
+
+/* Botão pequeno (ex: Ver cliente) */
+
+button.btn-sm {
+
+    padding: 6px 12px;
+
+    font-size: 13px;
+
+}
+
+/* Botão exportar JSON */
+
+.btn-exportar {
+
+    max-width: 140px;
+
+    font-size: 12px;
+
+    padding: 6px 10px;
+
+    white-space: normal;
+
+    word-wrap: break-word;
+
+}
+
+/* ============================= */
+/* TABELAS (Clientes / Endereços) */
+/* ============================= */
+
+table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+    margin-top: 20px;
+
+    background-color: white;
+
+}
+
+th,
+td {
+
+    padding: 10px;
+
+    border: 1px solid #ccc;
+
+    text-align: left;
+
+}
+
+th {
+
+    background-color: #007BFF;
+
+    color: white;
+
+}
+
+/* ============================= */
+/* LISTA DE CLIENTES (INDEX) */
+/* ============================= */
+
+.list-group {
+
+    background-color: white;
+
+    border-radius: 8px;
+
+    overflow: hidden;
+
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.08);
+
+}
+
+.list-group-item {
+
+    padding: 12px 16px;
+
+    border-bottom: 1px solid #e0e0e0;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+}
+
+.list-group-item:last-child {
+
+    border-bottom: none;
+
+}
+
+.list-group-item strong {
+
+    font-size: 16px;
+
+}
+
+.list-group-item .text-muted {
+
+    font-size: 13px;
+
+    margin-left: 10px;
+
+}
+
+/* ============================= */
+/* CABEÇALHO DAS TELAS */
+/* ============================= */
+
+.top-bar {
+
+    display: flex;
+
+    align-items: center;
+
+    margin-bottom: 15px;
+
+}
+
+.top-bar .titulo {
+
+    font-size: 26px;
+
+    font-weight: bold;
+
+}
+
+.top-bar .acoes {
+
+    margin-left: auto;
+
+}
+
+/* ============================= */
+/* ALERTAS */
+/* ============================= */
+
+.alert {
+
+    padding: 12px;
+
+    border-radius: 5px;
+
+    background-color: #e9ecef;
+
+    margin-top: 10px;
+
+}
+
+/* ============================= */
+/* RESPONSIVIDADE GERAL */
+/* ============================= */
+
+@media (max-width: 600px) {
+
+    body {
+
+        padding: 10px;
+
+    }
+
+    h1,
+    h2 {
+
+        font-size: 20px;
+
+    }
+
+    table {
+
+        font-size: 14px;
+
+    }
+
+    button {
+
+        font-size: 14px;
+
+    }
+
+    .list-group-item {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 8px;
+
+    }
+
+    .list-group-item button {
+
+        width: 100%;
+
+    }
+
+}
+
+/* ============================= */
+/* LOGIN (ISOLADO) */
+/* ============================= */
+
+.login-page {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    min-height: 100vh;
+
+    padding: 20px;
+
+}
+
+.login-box {
+
+    width: 100%;
+
+    max-width: 350px;
+
+    background-color: white;
+
+    padding: 30px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+
+}
+
+.btn-success {
+    background-color: #28a745;
+}
+
+.btn-secondary {
+    background-color: #6c757d;
+}
+
+/* Responsivo do login */
+
+@media (max-width: 480px) {
+
+    .login-box {
+
+        padding: 20px;
+
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 6px;
+        white-space: normal; /* permite quebrar texto */
+        word-break: break-word;
+    }
+
+    /* ESCONDER COLUNAS GRANDES */
+    th:nth-child(5),
+    td:nth-child(5),  /* Estado */
+
+    th:nth-child(6),
+    td:nth-child(6) { /* País */
+
+        display: none;
+    }
+
+    /* Deixar a tabela mais compacta */
+    th, td {
+        text-align: left;
+    }
+
+}
